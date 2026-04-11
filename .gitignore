@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env / secrets
+.env
+config.json
+secrets.json
+
+# Virtual env
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Temp
+*.tmp
+*.cache
+
+# IDE
+.vscode/
+.idea/
